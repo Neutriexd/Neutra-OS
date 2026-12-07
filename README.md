@@ -105,6 +105,10 @@ I am now working on the elf loader
 
 15:25 24.11.2026
 
+
+Lets gooooooo i did it, there is now Terminus font now it looks better than before WITHOUT THESE CAPITAL LETTERS and i have removed the start button cuz i dont wanna look like windows AND i did
+good progress on the elf loader AND i moved all files to root ( in the os ) becaus i thought would look much cooler to look at
+21:51 07.12.2026
 ## screenshots
 
 ### Neutra OS 0.4
