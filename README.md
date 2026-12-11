@@ -86,31 +86,31 @@ make distclean
 - added developer
 - added brush
 - uhh brush
-### Dev log
+## Dev log
 
 
-##18:33 17.11.2026
+### 18:33 17.11.2026
 
 I decidete to ad a dev log so i dont need to commit every thing that i make 
 but talk about that
 
-## 12:35 18.11.2026
+### 12:35 18.11.2026
 
 I finaly fixed booting evrey time i boot it will crash to recovery mode but now it boots and i will
 add better grapics, new window frame, better font, partially working browser, more apps, a secret feature ( good luck finding that iin the code ), a boot screen like linux that soon test scripts and does a self check, and more 
 
-## 21:38 22.11.2026
+### 21:38 22.11.2026
 Okay so i added bootflags.c .h and extendet header.asm and main.asm and will be working on a cross compiler and a elf loader so i can compile and run .exe´s in neutra ig 
 
-## 15:25 24.11.2026
+### 15:25 24.11.2026
 I am now working on the elf loader
 
-## 21:51 07.12.2026
+### 21:51 07.12.2026
 
 Lets gooooooo i did it, there is now Terminus font now it looks better than before WITHOUT THESE CAPITAL LETTERS and i have removed the start button cuz i dont wanna look like windows AND i did
 good progress on the elf loader AND i moved all files to root ( in the os ) becaus i thought would look much cooler to look at
 
-## 22:25 11.12.2026
+### 22:25 11.12.2026
 
 I am stuck at this stupid "[WARNING] Account check failed; sign in again" and "[WARNING] user sign-in" and this watchdog is absolute dog shit its not intercepting and i dont know why the font at the recovery shell looks bad
 and i dont wanna see what will come when i also compile the extra acpi, atapi satapi sata iso9660 exfat vfs ac97 and usb support cuz i was working on dll´s and .elfs and trying to port doom to neutra ( dont ask why ) 
