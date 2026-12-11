@@ -109,6 +109,10 @@ I am now working on the elf loader
 Lets gooooooo i did it, there is now Terminus font now it looks better than before WITHOUT THESE CAPITAL LETTERS and i have removed the start button cuz i dont wanna look like windows AND i did
 good progress on the elf loader AND i moved all files to root ( in the os ) becaus i thought would look much cooler to look at
 21:51 07.12.2026
+
+I am stuck at this stupid "[WARNING] Account check failed; sign in again" and "[WARNING] user sign-in" and this watchdog is absolute dog shit its not intercepting and i dont know why the font at the recovery shell looks bad
+and i dont wanna see what will come when i also compile the extra acpi, atapi satapi sata iso9660 exfat vfs ac97 and usb support cuz i was working on dll´s and .elfs and trying to port doom to neutra ( dont ask why ) 
+22:25 11.12.2026
 ## screenshots
 
 ### Neutra OS 0.4
