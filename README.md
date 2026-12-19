@@ -119,7 +119,7 @@ I dont like that at all, i updated the ui so there are some roundet edges on the
 i guess i had still 3 diffrent versions of the desktop ui that is overwriting the pixels but doesnt work cuz i tried to do a window system like in windows for example:
 you have 2 windows and on one window is a button and on the other on is another button if i click on the window  in front of window 2, window 1 would be focused and window 2 would no longer take any inputs from the user
 if you click on window, window 2 overwrites the pixels that are in the way of window 1 and disables all user inputs
-
+![neutra1.0alpha](Pic/alpha_bugver1.png)
 ### 23:04 19.12.2026
 Hmmm i could add that flight game from TOS, i know how to code basic game engines
 i think thats not even bad i could test the performance of neutra through that
@@ -127,7 +127,7 @@ but i dont know how to build it so the resolution doesnt matter, it stays the sa
 || nvm i just closed the game opend terminal and after 2 sec neutra jumpscared me NOT with a System error ( blue screen ) 
 but with a kernel panic, this code leeks more memory than container full with water bombarded buy a nuclear warhead
 
-![neutra1.0alpha](Pic/alpha_bugver1.png)
+
 
 ## screenshots
 
