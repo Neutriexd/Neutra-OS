@@ -125,7 +125,7 @@ Hmmm i could add that flight game from TOS, i know how to code basic game engine
 i think thats not even bad i could test the performance of neutra through that
 but i dont know how to build it so the resolution doesnt matter, it stays the same quality
 || nvm i just closed the game opend terminal and after 2 sec neutra jumpscared me NOT with a System error ( blue screen ) 
-but with a kernel panic, this code leeks more memory than container full with water bombarded buy a nuclear warhead
+but with a kernel panic, this code leaks more memory than a container full of water being bombarded by a nuclear warhead
 
 
 
