@@ -128,6 +128,7 @@ but i dont know how to build it so the resolution doesnt matter, it stays the sa
 but with a kernel panic, this code leaks more memory than a container full of water being bombarded by a nuclear warhead
 ### unknown 21.12.2026
 Uhh neutra? I dont speak enchanting table...
+
 ![neutra1.0enchanting table](Pic/enchanting_table_bugver1.png)
 
 ## screenshots
