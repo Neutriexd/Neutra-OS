@@ -126,9 +126,9 @@ i think thats not even bad i could test the performance of neutra through that
 but i dont know how to build it so the resolution doesnt matter, it stays the same quality
 || nvm i just closed the game opend terminal and after 2 sec neutra jumpscared me NOT with a System error ( blue screen ) 
 but with a kernel panic, this code leaks more memory than a container full of water being bombarded by a nuclear warhead
-
+### unknown 21.12.2026
 Uhh neutra? I dont speak enchanting table...
-![neutra1.0enchanting table](Pic/enchanting table_bugver1.png)
+![neutra1.0enchanting table](Pic/enchanting_table_bugver1.png)
 
 ## screenshots
 
