@@ -131,6 +131,11 @@ Uhh neutra? I dont speak enchanting table...
 
 ![neutra1.0enchanting table](Pic/enchanting_table_bugver1.png)
 
+
+
+### Merry Christmas 19:01  24.12.2026
+I builded NTRKRNL.ELF that contains the neutra kernel 
+go to the other repo for more information and how this works
 ## screenshots
 
 ### Neutra OS 0.4
